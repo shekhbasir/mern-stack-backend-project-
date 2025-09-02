@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+
+
+   <ul>
+      <% arr.forEach( item =>{ %>
+        <div style="background-color: rgb(216, 155, 155); color: black; border-radius: 20px; height: 200px; width: 400px;">
+        Name : <li><%= item.name %></li> <br> <br>
+        class : <li><%= item.std %></li> <br> <br>
+         <button><a href="/detail/<%= item.id %>">DETAIL'S</a></button>
+         <button><a href="/fav/<%= item.id %>">FAVOURITE</a></button>
+
+        </div> <br> <br> <br>
+    <%  }) %>
+    </ul>
+  
+</body>
+</html>
